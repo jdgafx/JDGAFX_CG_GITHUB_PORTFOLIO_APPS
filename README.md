@@ -213,4 +213,6 @@ is served by GitHub Pages at
 
 ---
 
+This project is tested with BrowserStack.
+
 Built by Christopher Gentile ([@jdgafx](https://github.com/jdgafx)) · [MIT License](LICENSE)
